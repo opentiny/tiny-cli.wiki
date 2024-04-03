@@ -24,7 +24,7 @@ tiny config list
 ```
 
 ```
-tiny i @opentiny/tiny-toolkit-pro@1.0.20-alpha.0
+tiny install @opentiny/tiny-toolkit-pro@1.0.20-alpha.0
 
 cat ~/.tiny/node_modules/@opentiny/tiny-toolkit-pro/package.json
 ```
