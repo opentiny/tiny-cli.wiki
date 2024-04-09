@@ -44,4 +44,16 @@ npm run build
 npm publish --access=public
 ```
 
+验证：
+
+```
+tiny install @opentiny/tiny-toolkit-pro
+
+cat ~/.tiny/node_modules/@opentiny/tiny-toolkit-pro/package.json
+```
+
+```
+tiny init pro
+```
+
 
