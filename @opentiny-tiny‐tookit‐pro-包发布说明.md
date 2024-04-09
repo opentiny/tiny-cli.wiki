@@ -5,7 +5,7 @@
 
 ```
 npm i
-npm build
+npm run build
 
 npm whoami 看下当前用户是否正确
 
